@@ -1,0 +1,263 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Gothic&family=Luckiest+Guy&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(/assets/imgs/photo-stone-texture-pattern.jpg);
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    height: 100vh;
+}
+
+#to-do-sec{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#title{
+    font-family: "Luckiest Guy", cursive;
+    font-weight: 400;
+    font-style: normal;
+    margin: 20px;
+    font-size: 50px;
+}
+
+#tasks-list{
+    text-transform: uppercase;
+    height: 500px;
+    width: 400px;
+    border: 1px solid #ffffff49;
+    border-radius: 30px;
+    background-color: #0f0e1067;
+    font-size: 30px;
+    font-family: "League Gothic", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+    font-size: 20px;
+    color: #ffffff;
+    
+
+}
+
+#container{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+}
+
+#column{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+#add-task{
+    width: 500px;
+    height: 225px;
+    border: 1px solid #ffffff49;
+    border-radius: 20px;
+    background-color: #0f0e1067;
+    font-family: "League Gothic", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+#score{
+    width: 500px;
+    height: 225px;
+    border: 1px solid #ffffff49;
+    border-radius: 20px;
+    background-color: #0f0e1067;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    font-family: "League Gothic", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+    font-size: 30px;
+}
+
+#tasks-list-itens{
+    display: flex;
+    align-items: center;
+    flex-direction: column
+}
+
+#tasks-list h2, 
+#add-task h2, 
+#score h2{
+    margin: 15px;
+}
+
+#input-area{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#input-area input{
+    width: 400px;
+    height: 50px;
+    border: 1px solid #ffffff49;
+    border-radius: 5px;
+    padding: 5px;
+    background-color: #0f0e1067;
+    color: #fff;
+}
+
+#input-area::placeholder{
+    color: #fff;
+}
+
+#input-area button{
+    width: 200px;
+    height: 50px;
+    border: 1px solid #ffffff49;
+    border-radius: 5px;
+    background-color: #0f0e1067;
+    color: #fff;
+}
+
+#list{
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+#list li{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid #ffffff49;
+    padding: 10px;
+    align-items: center;
+    border-radius: 10px;
+    
+}
+
+.div-btns button{
+    border: none;
+    padding: 5px;
+    border: 1px solid #ffffff49;
+    border-radius: 5px;
+    font-family: "League Gothic", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+    font-size: 20px;
+    color: #ffffff;
+    text-transform: uppercase;
+}
+
+.div-btns{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.done-btn{
+    background-color: #08d471;
+}
+
+.remove-btn{
+    background-color: #e02424;
+}
+
+#tasks-list p{
+    color: #ffffff49;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+        text-transform: lowercase;
+    font-size: 15px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+.limit-task-placeholder::placeholder{
+    color: #e02424;
+}
+
+#score h4{
+    font-size: 70px;
+}
+
+#btns-score{
+    display: flex;
+    gap: 10px;
+}
+
+#clear-score-btn{
+    background-color: #e02424;
+    border: none;
+    padding: 5px;
+    border: 1px solid #ffffff49;
+    border-radius: 5px;
+    font-family: "League Gothic", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+    font-size: 20px;
+    color: #ffffff;
+    text-transform: uppercase;
+
+}
+
+#view-btn{
+    background-color: #0f0e1000;
+    border: none;
+    padding: 5px;
+    border: 1px solid #ffffff49;
+    border-radius: 5px;
+}
+
+#view-btn a{
+    text-decoration: none;
+    font-family: "League Gothic", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+    font-size: 20px;
+    color: #ffffff;
+    text-transform: uppercase;
+}
+
+
+button:hover{
+    transition: 1s ease;
+    transform: scale(1.05);
+}

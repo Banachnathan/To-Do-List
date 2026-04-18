@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Gothic&family=Luckiest+Guy&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(/to-do-list/assets/imgs/photo-stone-texture-pattern.jpg);
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    height: 100vh;
+}
