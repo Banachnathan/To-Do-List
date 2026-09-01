@@ -7,7 +7,7 @@
 }
 
 body{
-    background-image: url(/assets/imgs/photo-stone-texture-pattern.jpg);
+    background-image: url(../imgs/32591221_2208_w026_n002_2422b_p1_2422.jpg);
     background-size: cover;
     background-position: center;
     color: #fff;
@@ -19,6 +19,7 @@ body{
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    margin: auto auto;
 }
 
 #title{
@@ -33,9 +34,9 @@ body{
     text-transform: uppercase;
     height: 500px;
     width: 400px;
-    border: 1px solid #ffffff49;
+    border: 2px solid #ffffff;
     border-radius: 30px;
-    background-color: #0f0e1067;
+    background-color: #283df718;
     font-size: 30px;
     font-family: "League Gothic", sans-serif;
     font-optical-sizing: auto;
@@ -65,9 +66,9 @@ body{
 #add-task{
     width: 500px;
     height: 225px;
-    border: 1px solid #ffffff49;
+    border: 2px solid #ffffff;
     border-radius: 20px;
-    background-color: #0f0e1067;
+    background-color: #283df718;
     font-family: "League Gothic", sans-serif;
     font-optical-sizing: auto;
     font-weight: 400;
@@ -83,9 +84,9 @@ body{
 #score{
     width: 500px;
     height: 225px;
-    border: 1px solid #ffffff49;
+    border: 2px solid #ffffff;
     border-radius: 20px;
-    background-color: #0f0e1067;
+    background-color: #283df718;
     display: flex;
     align-items: center;
     flex-direction: column;
@@ -120,7 +121,7 @@ body{
 #input-area input{
     width: 400px;
     height: 50px;
-    border: 1px solid #ffffff49;
+    border: 1px solid #ffffff;
     border-radius: 5px;
     padding: 5px;
     background-color: #0f0e1067;
@@ -128,8 +129,9 @@ body{
 }
 
 #input-area::placeholder{
-    color: #fff;
+    color: #ffffff;
 }
+
 
 #input-area button{
     width: 200px;
@@ -182,7 +184,7 @@ body{
 }
 
 .done-btn{
-    background-color: #08d471;
+    background-color: #04a758;
 }
 
 .remove-btn{
@@ -190,7 +192,7 @@ body{
 }
 
 #tasks-list p{
-    color: #ffffff49;
+    color: #c4b6b6;
     font-family: "Roboto", sans-serif;
     font-optical-sizing: auto;
     font-weight: 400;
@@ -234,28 +236,6 @@ body{
     text-transform: uppercase;
 
 }
-
-#view-btn{
-    background-color: #0f0e1000;
-    border: none;
-    padding: 5px;
-    border: 1px solid #ffffff49;
-    border-radius: 5px;
-}
-
-#view-btn a{
-    text-decoration: none;
-    font-family: "League Gothic", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 400;
-    font-style: normal;
-    font-variation-settings:
-    "wdth" 100;
-    font-size: 20px;
-    color: #ffffff;
-    text-transform: uppercase;
-}
-
 
 button:hover{
     transition: 1s ease;

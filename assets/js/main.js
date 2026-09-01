@@ -15,45 +15,43 @@ class createTODO{
 
 
     createElementsOnList(){
-        const li = document.createElement('li')
-        if (this.inputPlace.value == ''){
-            return
-        }
+    const taskText = this.inputPlace.value.trim()
 
-        li.textContent = this.inputPlace.value
+    if (taskText === '') return
 
-        
-
-        const doneBtn = document.createElement('button')
-        doneBtn.classList.add('done-btn')
-        doneBtn.textContent = 'Done'
-
-
-        const removeBtn = document.createElement('button')
-        removeBtn.classList.add('remove-btn')
-        removeBtn.textContent = 'Remove'
-
-        const divBtns = document.createElement('div')
-        divBtns.classList.add('div-btns')
-        divBtns.appendChild(doneBtn)
-        divBtns.appendChild(removeBtn)
-
-
-        li.appendChild(divBtns)
-        if (this.limitOfTasks > 5){
-            this.inputPlace.placeholder = 'You have reached the task limit'
-            this.inputPlace.classList.add('limit-task-placeholder')
-            return 
-        }
-
-        
-
-        this.limitOfTasks++
-
-        const list = this.ul.appendChild(li)
-        
-        return list
+    if (taskText.length > 25) {
+        this.inputPlace.value = ''
+        this.inputPlace.placeholder = 'maximum of 15 characters'
+        return
     }
+
+    const li = document.createElement('li')
+    li.textContent = taskText
+
+    const doneBtn = document.createElement('button')
+    doneBtn.classList.add('done-btn')
+    doneBtn.textContent = 'Done'
+
+    const removeBtn = document.createElement('button')
+    removeBtn.classList.add('remove-btn')
+    removeBtn.textContent = 'Remove'
+
+    const divBtns = document.createElement('div')
+    divBtns.classList.add('div-btns')
+    divBtns.appendChild(doneBtn)
+    divBtns.appendChild(removeBtn)
+
+    li.appendChild(divBtns)
+
+    if (this.limitOfTasks > 5) {
+        this.inputPlace.placeholder = 'You have reached the task limit'
+        this.inputPlace.classList.add('limit-task-placeholder')
+        return
+    }
+
+    this.limitOfTasks++
+    this.ul.appendChild(li)
+}
 
     completedTasks(el){
         const task = this.doneFunc(el)
