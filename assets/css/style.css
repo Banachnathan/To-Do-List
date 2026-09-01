@@ -12,14 +12,16 @@ body{
     background-position: center;
     color: #fff;
     height: 100vh;
+    overflow: hidden;
 }
 
 #to-do-sec{
+    margin-top: 10rem;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    margin: auto auto;
+    
 }
 
 #title{
@@ -121,25 +123,25 @@ body{
 #input-area input{
     width: 400px;
     height: 50px;
-    border: 1px solid #ffffff;
+    border: 2px solid #ffffff;
     border-radius: 5px;
     padding: 5px;
-    background-color: #0f0e1067;
+    background-color: #0f0e1000;
     color: #fff;
 }
 
-#input-area::placeholder{
-    color: #ffffff;
+#input-area input::placeholder{
+    color: #ffffffab;
 }
 
 
 #input-area button{
     width: 200px;
     height: 50px;
-    border: 1px solid #ffffff49;
+    border: 1px solid #0b3aa0;
     border-radius: 5px;
-    background-color: #0f0e1067;
-    color: #fff;
+    background-color: #ffffff;
+    color: #0b3aa0;
 }
 
 #list{
@@ -153,7 +155,7 @@ body{
 #list li{
     display: flex;
     justify-content: space-between;
-    border: 1px solid #ffffff49;
+    border: 1px solid #ffffff;
     padding: 10px;
     align-items: center;
     border-radius: 10px;
@@ -163,7 +165,7 @@ body{
 .div-btns button{
     border: none;
     padding: 5px;
-    border: 1px solid #ffffff49;
+    border: 1px solid #ffffff;
     border-radius: 5px;
     font-family: "League Gothic", sans-serif;
     font-optical-sizing: auto;
@@ -192,7 +194,7 @@ body{
 }
 
 #tasks-list p{
-    color: #c4b6b6;
+    color: #f3efef;
     font-family: "Roboto", sans-serif;
     font-optical-sizing: auto;
     font-weight: 400;
@@ -239,5 +241,5 @@ body{
 
 button:hover{
     transition: 1s ease;
-    transform: scale(1.05);
+    transform: scale(1.01);
 }
